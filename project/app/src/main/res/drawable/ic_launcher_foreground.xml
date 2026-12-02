@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 8-bit pixel black cat head -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M36,36h4v4h-4z M40,32h4v4h-4z M44,32h4v4h-4z M48,32h4v4h-4z M52,32h4v4h-4z M56,32h4v4h-4z M60,32h4v4h-4z M64,36h4v4h-4z M32,40h4v16h-4z M36,40h4v4h-4z M68,40h4v16h-4z M64,40h4v4h-4z M36,48h36v16h-36z" />
+    <!-- emerald eyes -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M42,50h6v6h-6z M60,50h6v6h-6z" />
+    <!-- whisker pixels -->
+    <path
+        android:fillColor="#1A2B3A"
+        android:pathData="M30,54h4v2h-4z M74,54h4v2h-4z M30,58h4v2h-4z M74,58h4v2h-4z" />
+    <!-- nose -->
+    <path
+        android:fillColor="#00CC66"
+        android:pathData="M52,56h4v4h-4z" />
+</vector>

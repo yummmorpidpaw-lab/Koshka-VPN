@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Koshka VPN</string>
+    <string name="notif_channel_name">Koshka VPN Status</string>
+    <string name="notif_title_connected">Koshka VPN • Connected</string>
+    <string name="notif_text">Your traffic is guarded by Koshka</string>
+</resources>
